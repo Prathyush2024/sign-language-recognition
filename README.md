@@ -9,8 +9,8 @@ The objective of this project is to facilitate communication through automated s
 ## Team Members
 
 * Member 1: Prathyush
-* Member 2: [Add Name]
-* Member 3: [Add Name]
+* Member 2: Harbin Ks
+* Member 3: Hamdhan T
 
 ## Technologies Used
 
